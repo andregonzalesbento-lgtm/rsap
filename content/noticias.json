@@ -1,0 +1,42 @@
+[
+  {
+    "data": "2026-12-15",
+    "tema": "Jornada e folgas",
+    "titulo": "Jornada de 42 horas começa a valer: STF mantém o fim da escala 6x1",
+    "resumo": "Desde 16 de dezembro, o limite semanal cai de 44 para 42 horas, com dois dias de descanso remunerado e sem redução de salário. As 42 horas podem ser distribuídas em cinco dias de até 8h24, e empresas e sindicatos têm 90 dias para ajustar acordos coletivos. Em dezembro de 2027 o limite passa para 40 horas.",
+    "fonte": "Congresso em Foco",
+    "url": "https://www.congressoemfoco.com.br/noticia/132477/stf-forma-maioria-para-manter-fim-da-escala-6x1-nesta-quarta"
+  },
+  {
+    "data": "2026-12-11",
+    "tema": "Jornada e folgas",
+    "titulo": "Portaria do MTE estende a mais categorias a compensação de folgas",
+    "resumo": "Quando a operação impede dar as duas folgas na mesma semana, mais categorias poderão compensá-las depois, desde que haja acordo coletivo e o descanso seja garantido.",
+    "fonte": "Ministério do Trabalho e Emprego",
+    "url": "https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo/2026/dezembro/portaria-do-mte-estende-a-mais-categorias-a-compensacao-de-folgas"
+  },
+  {
+    "data": "2026-12-11",
+    "tema": "Segurança do trabalho",
+    "titulo": "Normas de segurança da construção e da limpeza urbana são atualizadas",
+    "resumo": "A NR-18 ganhou novas exigências para betoneiras e instalações elétricas, e a NR-38 mudou as regras dos calçados de segurança.",
+    "fonte": "Ministério do Trabalho e Emprego",
+    "url": "https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo/2026/dezembro/ctpp-aprova-mudancas-em-normas-de-seguranca-e-saude-no-trabalho"
+  },
+  {
+    "data": "2026-12-09",
+    "tema": "Benefícios",
+    "titulo": "Abono salarial 2027 começa a ser pago em 15 de fevereiro",
+    "resumo": "Recebe quem ganhou em média até R$ 2.874 por mês em 2025. O pagamento depende das informações enviadas pela empresa ao eSocial, por isso vale conferir os dados dos funcionários.",
+    "fonte": "Ministério do Trabalho e Emprego",
+    "url": "https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo/2026/dezembro/abono-salarial-2027-comeca-a-ser-pago-em-15-de-fevereiro-a-25-4-milhoes-de-trabalhadores"
+  },
+  {
+    "data": "2026-11-25",
+    "tema": "Justiça do Trabalho",
+    "titulo": "STF valida exigência de indicar valores em ações trabalhistas",
+    "resumo": "Quem entra com uma ação trabalhista precisa informar quanto pede em cada item, o que ajuda a empresa a saber desde o início o tamanho da causa.",
+    "fonte": "Supremo Tribunal Federal",
+    "url": "https://noticias.stf.jus.br/postsnoticias/stf-valida-exigencia-de-indicacao-de-valor-em-acoes-trabalhistas/"
+  }
+]

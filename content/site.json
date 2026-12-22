@@ -1,0 +1,278 @@
+{
+  "siteUrl": "https://rsap-liart.vercel.app",
+  "nome": "RSAP Assessoria e Consultoria",
+  "razaoSocial": "RSAP Assessoria e Consultoria Ltda",
+  "cnpj": "",
+  "fundacao": 1989,
+  "empresasAtendidas": 95,
+  "whatsapp": "5511998732778",
+  "telefoneExibicao": "(11) 99873-2778",
+  "email": "giovane.irai@gmail.com",
+  "horario": "Segunda a sexta, das 8h às 17h24",
+  "horarioSchema": {
+    "dias": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday"
+    ],
+    "abre": "08:00",
+    "fecha": "17:24"
+  },
+  "atendimento": "São Paulo/SP: presencial e remoto. Outras cidades: remoto.",
+  "segmentos": [
+    "Estúdios de beleza",
+    "Restaurantes",
+    "Oficinas",
+    "Indústria",
+    "Comércio"
+  ],
+  "fotos": {
+    "_comoUsar": "Cada foto fica em site-rsap-novo/assets/img/fotos/<arquivo>.webp (1600px) e <arquivo>-800.webp (800px). Se o arquivo não existir, o site mostra a arte azul no lugar, sem quebrar.",
+    "hero": {
+      "arquivo": "hero-escritorio",
+      "alt": "Mesa de escritório à noite com calculadora, holerites e caneta",
+      "fonte": "gemini",
+      "licenca": "Imagem gerada no Gemini para a RSAP",
+      "w": 1248,
+      "h": 832,
+      "w2": 800
+    },
+    "servicos": {
+      "arquivo": "pg-servicos",
+      "alt": "Mesa com pastas de documentos, carimbo, calculadora e bandeja de papéis",
+      "fonte": "gemini",
+      "licenca": "Imagem gerada no Gemini para a RSAP",
+      "w": 1248,
+      "h": 832,
+      "w2": 800
+    },
+    "sobre": {
+      "arquivo": "pg-sobre",
+      "alt": "Escritório de departamento pessoal com pastas organizadas, calculadora e planilha no monitor",
+      "fonte": "gemini",
+      "licenca": "Imagem gerada no Gemini para a RSAP",
+      "w": 1248,
+      "h": 832,
+      "w2": 800
+    },
+    "contato": {
+      "arquivo": "pg-contato",
+      "alt": "Mão segurando um celular com uma conversa aberta, sobre uma mesa com caderno e caneta",
+      "fonte": "gemini",
+      "licenca": "Imagem gerada no Gemini para a RSAP",
+      "w": 1248,
+      "h": 832,
+      "w2": 800
+    },
+    "segmentos": [
+      {
+        "nome": "Estúdios de beleza",
+        "icone": "fa-scissors",
+        "arquivo": "seg-beleza",
+        "alt": "Cabeleireira arrumando o cabelo de uma cliente em um salão",
+        "fonte": "gemini",
+        "licenca": "Imagem gerada no Gemini para a RSAP",
+        "w": 895,
+        "h": 1118,
+        "w2": 640
+      },
+      {
+        "nome": "Restaurantes",
+        "icone": "fa-utensils",
+        "arquivo": "seg-restaurante",
+        "alt": "Cozinheiro finalizando um prato na cozinha de um restaurante",
+        "fonte": "gemini",
+        "licenca": "Imagem gerada no Gemini para a RSAP",
+        "w": 895,
+        "h": 1118,
+        "w2": 640
+      },
+      {
+        "nome": "Oficinas",
+        "icone": "fa-screwdriver-wrench",
+        "arquivo": "seg-oficina",
+        "alt": "Mecânico ajustando o motor de um carro na oficina",
+        "fonte": "gemini",
+        "licenca": "Imagem gerada no Gemini para a RSAP",
+        "w": 895,
+        "h": 1118,
+        "w2": 640
+      },
+      {
+        "nome": "Indústria",
+        "icone": "fa-industry",
+        "arquivo": "seg-industria",
+        "alt": "Operadora usando o painel de uma máquina em uma fábrica",
+        "fonte": "gemini",
+        "licenca": "Imagem gerada no Gemini para a RSAP",
+        "w": 895,
+        "h": 1118,
+        "w2": 640
+      },
+      {
+        "nome": "Comércio",
+        "icone": "fa-store",
+        "arquivo": "seg-comercio",
+        "alt": "Balcão com caixa de uma pequena loja com prateleiras organizadas",
+        "fonte": "gemini",
+        "licenca": "Imagem gerada no Gemini para a RSAP",
+        "w": 895,
+        "h": 1118,
+        "w2": 640
+      }
+    ]
+  },
+  "servicos": [
+    {
+      "id": "rotina-mensal",
+      "titulo": "Rotina mensal",
+      "resumo": "O que acontece todo mês, do cálculo ao envio.",
+      "itens": [
+        [
+          "Folha de pagamento",
+          "Cálculo de proventos, descontos, horas extras e benefícios, conferido antes do fechamento."
+        ],
+        [
+          "Fechamento de impostos",
+          "Apuração e guias de INSS e FGTS dentro do prazo."
+        ],
+        [
+          "eSocial",
+          "Envio dos eventos da folha e das movimentações de pessoal."
+        ],
+        [
+          "Pró-labore",
+          "Cálculo e encargos da retirada mensal dos sócios."
+        ]
+      ]
+    },
+    {
+      "id": "entradas-e-saidas",
+      "titulo": "Entradas e saídas",
+      "resumo": "Cada contratação, férias e desligamento, com os documentos certos.",
+      "itens": [
+        [
+          "Admissão",
+          "Registro do funcionário, documentação e envio ao eSocial."
+        ],
+        [
+          "Férias e 13º salário",
+          "Programação, cálculo, avisos e pagamentos no prazo."
+        ],
+        [
+          "Rescisão",
+          "Cálculo das verbas, termo de rescisão e guias do desligamento."
+        ]
+      ]
+    },
+    {
+      "id": "contratos-e-revisao",
+      "titulo": "Contratos especiais e revisão",
+      "resumo": "Regras próprias e uma segunda conferência da folha.",
+      "itens": [
+        [
+          "Estagiários",
+          "Controle de contrato, bolsa e recesso."
+        ],
+        [
+          "Jovem aprendiz",
+          "Contratação e rotina dentro das regras da aprendizagem."
+        ],
+        [
+          "Revisão de rubricas",
+          "Conferência da folha para corrigir distorções e evitar passivos."
+        ]
+      ]
+    }
+  ],
+  "passos": [
+    [
+      "Primeira conversa",
+      "Pelo WhatsApp, telefone ou pessoalmente, você conta como está a rotina de pessoal da empresa."
+    ],
+    [
+      "Levantamento",
+      "Reunimos cadastros, rubricas e o histórico da folha para entender o que precisa de ajuste."
+    ],
+    [
+      "Primeira folha acompanhada",
+      "Processamos o primeiro mês junto com você e corrigimos o que for necessário."
+    ],
+    [
+      "Rotina mensal",
+      "Folha, guias e eSocial passam a seguir um calendário fixo, com você sempre informado."
+    ]
+  ],
+  "valores": [
+    [
+      "Atendimento direto",
+      "Você fala com quem executa a sua folha, sem intermediários."
+    ],
+    [
+      "Prazos cumpridos",
+      "Guias, eSocial e pagamentos seguem um calendário definido."
+    ],
+    [
+      "Sigilo dos dados",
+      "Salários e dados dos funcionários ficam restritos a quem processa a folha."
+    ],
+    [
+      "Orientação de verdade",
+      "Além do cálculo, explicamos o efeito de cada decisão no caixa da empresa."
+    ]
+  ],
+  "faqServicos": [
+    [
+      "Que tipo de empresa a RSAP atende?",
+      "Empresas de todos os segmentos e portes, como estúdios de beleza, restaurantes, oficinas, indústrias e comércio. O escopo é definido pelo número de funcionários e pelo apoio que a empresa precisa."
+    ],
+    [
+      "Como funciona a troca de assessoria para a RSAP?",
+      "Começamos com o levantamento dos cadastros e do histórico da folha. Depois definimos o calendário de fechamento e acompanhamos de perto o primeiro mês."
+    ],
+    [
+      "Vocês cuidam do eSocial e dos impostos da folha?",
+      "Sim. O envio dos eventos ao eSocial e o fechamento de INSS e FGTS fazem parte da rotina, sempre conferidos antes do envio."
+    ],
+    [
+      "O atendimento é presencial ou remoto?",
+      "Em São Paulo/SP atendemos de forma presencial e remota. Para empresas de outras cidades, o atendimento é remoto."
+    ],
+    [
+      "Como os dados dos funcionários são protegidos?",
+      "As informações ficam restritas às pessoas envolvidas no processamento, com acesso controlado e conferências que evitam exposição de salários e dados pessoais."
+    ],
+    [
+      "Como pedir um orçamento?",
+      "Pelo WhatsApp (11) 99873-2778, pelo e-mail giovane.irai@gmail.com ou pela página de contato. Atendemos de segunda a sexta, das 8h às 17h24."
+    ]
+  ],
+  "faqRescisao": [
+    [
+      "A calculadora mostra o valor líquido?",
+      "Não. Ela mostra o valor bruto estimado, sem os descontos de INSS e Imposto de Renda e sem médias de horas extras ou adicionais. O valor final depende desses itens e da convenção coletiva da categoria."
+    ],
+    [
+      "Qual é o prazo para pagar a rescisão?",
+      "A empresa tem até 10 dias, contados a partir do fim do contrato, para pagar as verbas e entregar os documentos do desligamento."
+    ],
+    [
+      "Como funciona o aviso prévio proporcional?",
+      "O aviso prévio tem 30 dias, mais 3 dias por ano completo de trabalho na empresa, até o limite de 90 dias."
+    ],
+    [
+      "O que muda no acordo entre as partes?",
+      "No acordo, o aviso prévio indenizado e a multa do FGTS caem pela metade (a multa fica em 20%). O funcionário pode sacar até 80% do FGTS e não recebe seguro-desemprego."
+    ],
+    [
+      "E se o funcionário trabalhou sem registro?",
+      "Antes do acerto, o vínculo precisa ser regularizado, com registro e recolhimento de INSS e FGTS do período. Pagar só em dinheiro pode gerar um passivo trabalhista maior depois."
+    ],
+    [
+      "A calculadora substitui o cálculo oficial?",
+      "Não. Ela serve para você ter uma ideia do valor. Para fechar a rescisão com segurança, fale com a RSAP."
+    ]
+  ]
+}

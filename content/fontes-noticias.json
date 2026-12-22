@@ -1,0 +1,23 @@
+{
+  "_comoUsar": "O robô (tools/fetch-news.mjs) lê estes feeds todo dia útil, guarda só as notícias com palavras da lista 'palavras' e nenhuma da lista 'bloqueadas', e coloca no topo de content/noticias.json. Guarda manchete, fonte, data e link; o resumo fica vazio até a revisão semanal.",
+  "feeds": [
+    { "nome": "Agência Brasil", "url": "https://agenciabrasil.ebc.com.br/rss/economia/feed.xml" },
+    { "nome": "Google Notícias (trabalho)", "url": "https://news.google.com/rss/search?q=eSocial+OR+FGTS+OR+CLT+OR+%22jornada+de+trabalho%22+OR+%2213%C2%BA+sal%C3%A1rio%22+OR+%22sal%C3%A1rio+m%C3%ADnimo%22+when:7d&hl=pt-BR&gl=BR&ceid=BR:pt-419" },
+    { "nome": "Google Notícias (MTE)", "url": "https://news.google.com/rss/search?q=site:gov.br/trabalho-e-emprego+when:14d&hl=pt-BR&gl=BR&ceid=BR:pt-419" }
+  ],
+  "palavras": ["esocial", "fgts", "clt", "folha de pagamento", "jornada", "6x1", "hora extra", "horas extras", "13º", "décimo terceiro", "férias", "rescisão", "aviso prévio", "salário mínimo", "piso salarial", "abono salarial", "seguro-desemprego", "inss", "contribuição previdenciária", "pró-labore", "jovem aprendiz", "aprendizagem", "estágio", "estagiário", "justiça do trabalho", "tst", "trabalhista", "ministério do trabalho", "mte", "norma regulamentadora", "nr-", "caged", "rais", "dctfweb", "fgts digital", "convenção coletiva", "acordo coletivo", "empregador", "empregada doméstica", "carteira de trabalho"],
+  "bloqueadas": ["bet", "apostas", "futebol", "novela", "celebridade", "horóscopo", "loteria", "mega-sena"],
+  "temas": {
+    "Jornada e folgas": ["jornada", "6x1", "folga", "hora extra", "horas extras", "descanso"],
+    "Benefícios": ["abono", "seguro-desemprego", "pis", "vale-transporte", "vale-refeição", "auxílio"],
+    "eSocial e obrigações": ["esocial", "dctfweb", "fgts digital", "rais", "caged", "declaração"],
+    "Salário e encargos": ["salário mínimo", "piso", "inss", "fgts", "contribuição", "imposto de renda", "pró-labore", "13º", "décimo terceiro"],
+    "Justiça do Trabalho": ["tst", "stf", "justiça do trabalho", "tribunal", "julgamento", "decisão"],
+    "Segurança do trabalho": ["nr-", "norma regulamentadora", "segurança do trabalho", "acidente", "saúde do trabalhador"],
+    "Contratação": ["aprendiz", "estágio", "estagiário", "contratação", "admissão", "carteira de trabalho"]
+  },
+  "temaPadrao": "Legislação",
+  "maxNovasPorDia": 3,
+  "maxTotal": 24,
+  "diasMax": 90
+}

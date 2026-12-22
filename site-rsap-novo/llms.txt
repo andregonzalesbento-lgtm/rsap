@@ -1,0 +1,35 @@
+# RSAP Assessoria e Consultoria
+> Assessoria em folha de pagamento e departamento pessoal para empresas, em São Paulo/SP, desde 1989. Atende 95 empresas de vários segmentos.
+
+## O que fazemos
+- Folha de pagamento: Cálculo de proventos, descontos, horas extras e benefícios, conferido antes do fechamento.
+- Fechamento de impostos: Apuração e guias de INSS e FGTS dentro do prazo.
+- eSocial: Envio dos eventos da folha e das movimentações de pessoal.
+- Pró-labore: Cálculo e encargos da retirada mensal dos sócios.
+- Admissão: Registro do funcionário, documentação e envio ao eSocial.
+- Férias e 13º salário: Programação, cálculo, avisos e pagamentos no prazo.
+- Rescisão: Cálculo das verbas, termo de rescisão e guias do desligamento.
+- Estagiários: Controle de contrato, bolsa e recesso.
+- Jovem aprendiz: Contratação e rotina dentro das regras da aprendizagem.
+- Revisão de rubricas: Conferência da folha para corrigir distorções e evitar passivos.
+
+## Quem atendemos
+Empresas de todos os segmentos e portes, como estúdios de beleza, restaurantes, oficinas, indústria, comércio.
+
+## Onde atendemos
+São Paulo/SP: presencial e remoto. Outras cidades: remoto.
+
+## Horário
+Segunda a sexta, das 8h às 17h24.
+
+## Contato
+WhatsApp e telefone: (11) 99873-2778
+E-mail: giovane.irai@gmail.com
+
+## Páginas principais
+- Início: https://rsap-liart.vercel.app/
+- Serviços: https://rsap-liart.vercel.app/servicos
+- Calculadora: https://rsap-liart.vercel.app/calculadora-rescisao
+- Notícias: https://rsap-liart.vercel.app/noticias
+- Sobre: https://rsap-liart.vercel.app/sobre
+- Contato: https://rsap-liart.vercel.app/contato

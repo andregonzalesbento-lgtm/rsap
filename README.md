@@ -1,15 +1,16 @@
 <div align="center">
 
-<img src="site-rsap-novo/logo-480.jpg" alt="Logo RSAP Assessoria e Consultoria" width="140">
+<img src="site-rsap-novo/assets/img/logo-3d.webp" alt="Logo RSAP Assessoria e Consultoria" width="220">
 
 # RSAP Assessoria e Consultoria
 
-**Site institucional de uma assessoria em folha de pagamento e departamento pessoal, em São Paulo, atuando desde 1989.**
+**Site institucional de uma assessoria em folha de pagamento e departamento pessoal, em São Paulo, desde 1989.**
 
 [![Site no ar](https://img.shields.io/badge/site-no%20ar-0C2340?style=for-the-badge)](https://rsap-liart.vercel.app)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Node.js](https://img.shields.io/badge/gerador-Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 
 🔗 **[rsap-liart.vercel.app](https://rsap-liart.vercel.app)**
@@ -20,113 +21,132 @@
 
 ## 📌 Sobre o projeto
 
-A RSAP cuida da rotina de departamento pessoal de **95 empresas** de vários segmentos: estúdios de beleza, restaurantes, oficinas, indústria, comércio e outros. O site antigo, feito num construtor de sites, saiu do ar por pendência de pagamento e não tinha domínio próprio, conteúdo atualizado nem ferramentas para o cliente.
+A RSAP cuida do departamento pessoal de **95 empresas** de vários segmentos. O site começou como uma página única e virou um **site de 6 páginas**, para que cada assunto tenha o seu lugar e nada fique amontoado:
 
-Este projeto refaz o site do zero com três objetivos:
+| Página | Endereço | Para quê |
+|---|---|---|
+| Início | `/` | Apresenta a RSAP e leva às três partes principais |
+| Serviços | `/servicos` | Os 10 serviços em 3 grupos, como começar e perguntas frequentes |
+| Calculadora | `/calculadora-rescisao` | Estimativa de rescisão, explicação de cada verba e dúvidas |
+| Notícias | `/noticias` | Mudanças na lei trabalhista, com resumo e link para a fonte |
+| Sobre | `/sobre` | História, anos de atuação e valores |
+| Contato | `/contato` | Canais de atendimento e formulário que abre o WhatsApp |
 
-1. **Passar confiança:** apresentar a empresa, os serviços e os mais de 30 anos de experiência com clareza.
-2. **Gerar contatos:** levar o visitante ao WhatsApp, telefone ou e-mail, sem área do cliente, como o dono pediu.
-3. **Atrair visitas pelo Google:** notícias trabalhistas atualizadas e uma calculadora de rescisão, que é o que mais se busca no nicho.
-
-O site é **uma página só, em HTML, CSS e JavaScript puros**, sem framework e sem build. Ele abre rápido, é barato de hospedar e fácil de manter.
+O contato é só por WhatsApp, telefone e e-mail, sem área do cliente.
 
 ---
 
-## ✨ Funcionalidades
+## 🧱 Como o site é feito
 
-| Seção | O que faz |
-|---|---|
-| **Topo** | Emblema da marca em destaque, chamada principal e os números da empresa (desde 1989, 95 empresas, SP e todo o Brasil). |
-| **Serviços** | Dez serviços em três grupos (rotina mensal, entradas e saídas, contratos especiais e revisão), cada grupo com uma ilustração em SVG feita para o projeto. |
-| **Como funciona** | Os 4 passos para começar com a RSAP. |
-| **Calculadora de rescisão** | Estimativa das verbas rescisórias, atualizada enquanto a pessoa digita, com envio do resultado pronto para o WhatsApp. |
-| **Notícias trabalhistas** | Manchete, resumo curto, tema, data e link para a fonte. A notícia mais recente aparece em destaque. |
-| **Sobre** | História da empresa e um contador de anos de atuação que se atualiza sozinho. |
-| **Perguntas frequentes** | Perguntas que abrem e fecham com um clique. |
-| **Contato** | WhatsApp, e-mail, horário e área de atendimento, mais um formulário que monta a mensagem e abre o WhatsApp. |
+O site é **HTML, CSS e JavaScript puros**, sem framework. Um gerador simples em Node.js (`tools/build.mjs`) lê o conteúdo de arquivos JSON e escreve as páginas HTML prontas.
 
-**Outros detalhes:**
-- 📱 Layout responsivo, testado em celular (375 px) e desktop, sem rolagem lateral.
-- 🧭 O menu destaca a seção que está na tela, e no celular vira um menu que abre e fecha.
-- ♿ Foco visível no teclado, textos alternativos nas imagens e animações desligadas para quem pede menos movimento no sistema.
-- 🔍 SEO: título e descrição, Open Graph, dados estruturados (Schema.org `AccountingService`), `robots.txt` e `sitemap.xml`.
+**Por que um gerador?**
+- **Conteúdo num lugar só:** telefone, serviços, notícias e perguntas ficam em `content/`, e não espalhados por 6 páginas.
+- **Google e IAs leem tudo:** as páginas já saem com o texto completo no HTML, sem depender de JavaScript para aparecer.
+- **Cabeçalho e rodapé sempre iguais** em todas as páginas.
+
+```
+rsap/
+├── content/
+│   ├── site.json          ← dados da empresa, serviços, passos, valores e perguntas
+│   └── noticias.json      ← notícias trabalhistas (a mais nova no topo)
+├── tools/
+│   └── build.mjs          ← gerador das páginas
+├── site-rsap-novo/        ← pasta publicada pela Vercel (Root Directory)
+│   ├── index.html, servicos.html, calculadora-rescisao.html,
+│   │   noticias.html, sobre.html, contato.html, 404.html   ← geradas
+│   ├── sitemap.xml, robots.txt, llms.txt                    ← gerados
+│   ├── vercel.json        ← URLs limpas e cache
+│   ├── favicon.png
+│   └── assets/
+│       ├── css/site.css           ← estilos de todas as páginas
+│       ├── js/site.js             ← menu, filtro de notícias, formulário
+│       ├── js/calculadora.js      ← lógica da calculadora
+│       └── img/                   ← logo 3D, logo pequeno, imagem de compartilhamento
+├── README.md
+└── LICENSE
+```
+
+> ⚠️ **Não edite os `.html` de `site-rsap-novo/` à mão.** Eles são reescritos pelo gerador. Mude o conteúdo em `content/` (ou o layout em `tools/build.mjs`) e gere de novo.
+
+---
+
+## ✏️ Como atualizar
+
+Precisa do [Node.js](https://nodejs.org) 18 ou mais novo.
+
+### Adicionar uma notícia
+1. Abra `content/noticias.json` e coloque um item novo (a ordem não importa, o gerador ordena pela data):
+   ```json
+   {
+     "data": "2027-01-20",
+     "tema": "eSocial",
+     "titulo": "Manchete da notícia",
+     "resumo": "Uma ou duas frases com as suas palavras, sem copiar o texto da matéria.",
+     "fonte": "Nome do site da fonte",
+     "url": "https://link-da-noticia"
+   }
+   ```
+2. Rode `node tools/build.mjs`.
+3. Faça o commit e o push. A Vercel publica sozinha em uns 30 segundos.
+
+A notícia mais nova vira o destaque. Os filtros por tema aparecem sozinhos quando pelo menos 2 temas tiverem 2 ou mais notícias. Por isso, vale repetir os nomes de tema (por exemplo, sempre "eSocial", e não "e-Social" numa e "eSocial" noutra).
+
+### Notícias automáticas (robô)
+De segunda a sexta, às 07:17 (horário de Brasília), o GitHub Actions roda `.github/workflows/noticias.yml`:
+1. `tools/fetch-news.mjs` lê os feeds de `content/fontes-noticias.json` (Agência Brasil e Google Notícias).
+2. Guarda só notícias com termos trabalhistas (lista `palavras`) e descarta as da lista `bloqueadas` e as repetidas.
+3. Entram no máximo 3 por dia, só com manchete, fonte, data e link (`"resumo": ""`, `"auto": true`).
+4. Se entrou alguma, gera as páginas, faz o commit e a Vercel publica sozinha.
+
+Para rodar na mão: aba **Actions > Atualizar notícias > Run workflow**. Para testar no computador sem gravar: `node tools/fetch-news.mjs --dry`.
+
+O robô nunca apaga nem mexe nas notícias com resumo escrito à mão, nem nas marcadas com `"fixo": true` (que ficam sempre no topo) ou `"manual": true`. Para preencher o resumo de uma notícia automática, escreva o texto no campo `resumo` e troque `"auto": true` por `"manual": true`.
+
+### Fotos
+As fotos ficam em `site-rsap-novo/assets/img/fotos/`: `<arquivo>.webp` (grande) e `<arquivo>-800.webp` (celular). A lista, com texto alternativo, fonte e licença, fica em `content/site.json`, no bloco `fotos`, e os créditos em `site-rsap-novo/assets/img/fotos/CREDITOS.md`. Se uma foto faltar, o site mostra a arte azul no lugar, sem quebrar.
+
+Para trocar por imagens do Gemini, crie a pasta `fotos-gemini/` na raiz com os arquivos `1-sobre`, `2-contato`, `3-hero`, `4-servicos`, `5-beleza`, `6-restaurante`, `7-oficina`, `8-industria` e `9-comercio` (qualquer formato de imagem) e peça ao Claude do VS Code para converter. Essa pasta não vai para o GitHub.
+
+### Mudar telefone, e-mail, horário ou serviços
+Edite `content/site.json` e rode `node tools/build.mjs`.
+
+### Quando o domínio próprio estiver pronto
+Troque `siteUrl` em `content/site.json` para `https://rsapassessoria.com.br` e gere de novo. Os links canônicos, o sitemap, o `robots.txt` e o `llms.txt` são atualizados juntos.
+
+### Ver o site no computador antes de publicar
+`node tools/build.mjs --preview` gera uma versão com links `.html` para abrir direto no navegador. **Depois, rode `node tools/build.mjs` (sem `--preview`) antes do commit.**
 
 ---
 
 ## 🧮 Calculadora de rescisão
 
-A calculadora faz uma **estimativa bruta**, sem descontos de INSS e IR e sem médias de horas extras ou adicionais. Ela segue as regras gerais da CLT:
+Estimativa **bruta** (sem INSS e IR), seguindo as regras gerais da CLT:
 
-| Verba | Regra usada |
+| Verba | Regra |
 |---|---|
 | Saldo de salário | (salário ÷ 30) × dias trabalhados no mês da saída |
-| Aviso prévio | 30 dias + 3 por ano completo, até 90 dias. Metade no acordo. Desconto de 30 dias se o funcionário pedir demissão e não cumprir. |
-| 13º proporcional | 1/12 por mês com 15 dias ou mais trabalhados, contando a projeção do aviso indenizado |
+| Aviso prévio | 30 dias + 3 por ano completo, até 90. Metade no acordo. Desconto de 30 dias no pedido de demissão sem cumprir o aviso. |
+| 13º proporcional | 1/12 por mês com 15 dias ou mais, contando o aviso indenizado. Em dezembro, pergunta se o 13º do ano já foi pago. |
 | Férias proporcionais + 1/3 | 1/12 por mês desde o último aniversário de admissão |
-| Férias vencidas + 1/3 | Opcional, marcada pelo usuário |
-| Multa do FGTS | 40% (sem justa causa) ou 20% (acordo), sobre os depósitos estimados. Aparece separada, porque é depositada na conta do FGTS. |
+| Férias vencidas + 1/3 | Opcional |
+| Multa do FGTS | 40% (sem justa causa) ou 20% (acordo), mostrada à parte |
 
-Tipos de desligamento: **sem justa causa, pedido de demissão, acordo entre as partes e justa causa**. Há também a opção **"funcionário sem registro"**, que mostra um alerta sobre regularizar o vínculo antes do acerto.
-
-> ⚠️ A calculadora serve como referência e não substitui o cálculo oficial, que considera convenção coletiva, médias e a documentação do funcionário.
+Tem também a opção "funcionário sem registro", que mostra um alerta sobre regularizar o vínculo. A calculadora não substitui o cálculo oficial.
 
 ---
 
-## 🗂️ Estrutura
+## 🔍 SEO, IA e acessibilidade
 
-```
-rsap/
-├── site-rsap-novo/        ← pasta publicada pela Vercel (Root Directory)
-│   ├── index.html         ← o site inteiro: HTML, CSS e JavaScript
-│   ├── logo-96.jpg        ← logo do cabeçalho e do rodapé
-│   ├── logo-480.jpg       ← logo em alta resolução (Open Graph)
-│   ├── logo-emblem.webp   ← emblema do topo, com fundo transparente
-│   ├── favicon.png
-│   ├── robots.txt
-│   ├── sitemap.xml
-│   └── vercel.json        ← cache das imagens e URLs limpas
-├── README.md
-└── LICENSE
-```
+- Título, descrição e link canônico próprios em cada página.
+- Dados estruturados (Schema.org): `AccountingService`, `BreadcrumbList`, `FAQPage`, `WebApplication` e `ItemList`.
+- `robots.txt` liberando buscadores e assistentes de IA, `sitemap.xml` com as 6 páginas e `llms.txt` com os fatos da empresa.
+- Testado com axe (WCAG 2.2 AA): link para pular ao conteúdo, foco visível, rótulos em todos os campos, alvos de toque de 44px ou mais e animações desligadas para quem pede menos movimento.
+- Transição suave entre páginas nos navegadores compatíveis (View Transitions), sem afetar os outros.
 
 ---
 
-## ✏️ Como atualizar o conteúdo
-
-Todo o texto que muda com frequência fica num bloco só, no final do `index.html`:
-
-```js
-/* ====== CONTEÚDO EDITÁVEL ====== */
-```
-
-### Adicionar uma notícia
-Coloque um item novo **no topo** da lista `noticias`. O primeiro item vira o destaque automaticamente.
-
-```js
-{
-  data: '20 jan 2027',
-  tag: 'eSocial',
-  titulo: 'Manchete da notícia',
-  resumo: 'Uma ou duas frases escritas com as suas palavras, sem copiar o texto da matéria.',
-  fonte: 'Nome do site da fonte',
-  url: 'https://link-da-noticia'
-},
-```
-
-Dica: mantenha de 4 a 5 notícias no ar e apague as mais antigas.
-
-### Outras listas
-- `servicos`: os grupos e os serviços de cada um.
-- `faq`: perguntas e respostas.
-- `WA`: o número de WhatsApp usado em todos os botões.
-
-Depois de editar, é só fazer o commit na branch `main`. A Vercel publica sozinha em uns 30 segundos.
-
----
-
-## 🚀 Deploy
-
-Hospedado na **Vercel**, ligada a este repositório:
+## 🚀 Deploy (Vercel)
 
 | Configuração | Valor |
 |---|---|
@@ -135,17 +155,18 @@ Hospedado na **Vercel**, ligada a este repositório:
 | Build / Output / Install Command | vazios |
 | Branch de produção | `main` |
 
-Para testar no computador, basta abrir o `index.html` no navegador ou usar a extensão **Live Server** do VS Code.
+As páginas são geradas no computador e enviadas prontas, então a Vercel não precisa rodar nenhum build.
 
 ---
 
 ## 🛣️ Próximos passos
 
-- [ ] Registrar o domínio `rsapassessoria.com.br` e ligar na Vercel. Por ser um site comercial, o plano adequado da Vercel é o Pro.
-- [ ] Cadastrar o site no Google Search Console e criar o perfil no Google Meu Negócio.
+- [ ] Registrar `rsapassessoria.com.br`, ligar na Vercel e trocar o `siteUrl`.
+- [ ] Informar o CNPJ em `content/site.json` (campo `cnpj`) para ele aparecer no rodapé e nos dados estruturados.
+- [ ] Criar o Google Meu Negócio e cadastrar a empresa em diretórios do setor, como o oHub.
+- [ ] Cadastrar o site no Google Search Console e enviar o `sitemap.xml`.
 - [ ] Adicionar depoimentos reais de clientes, com autorização.
-- [ ] Adicionar o Instagram da RSAP quando o perfil for criado.
-- [ ] Adicionar uma foto real do escritório ou da equipe na seção "Sobre".
+- [ ] Adicionar uma foto real da equipe ou do escritório na página Sobre.
 
 ---
 
