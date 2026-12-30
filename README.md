@@ -95,7 +95,7 @@ A notícia mais nova vira o destaque. Os filtros por tema aparecem sozinhos quan
 ### Notícias automáticas (robô)
 De segunda a sexta, às 07:17 (horário de Brasília), o GitHub Actions roda `.github/workflows/noticias.yml`:
 1. `tools/fetch-news.mjs` lê os feeds de `content/fontes-noticias.json` (Agência Brasil e Google Notícias).
-2. Guarda só notícias com termos trabalhistas (lista `palavras`) e descarta as da lista `bloqueadas` e as repetidas.
+2. Dá pontos para cada notícia (termo forte vale 2, fraco vale 1) e só guarda as que somam 2 ou mais e não têm termo bloqueado. Descarta as que repetem o assunto de outra dos últimos 10 dias (fica a primeira). A cada rodada, também limpa as automáticas que já estão no arquivo com essas mesmas regras.
 3. Entram no máximo 3 por dia, só com manchete, fonte, data e link (`"resumo": ""`, `"auto": true`).
 4. Se entrou alguma, gera as páginas, faz o commit e a Vercel publica sozinha.
 
