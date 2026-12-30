@@ -78,7 +78,8 @@ const has = (txt, w) => { const k = norm(w); const re = new RegExp(`(^|[^a-z0-9]
 const textoDe = n => norm(n.titulo + ' ' + (n.texto || ''));
 const pontos = n => { const t = textoDe(n); return CFG.fortes.filter(w => has(t, w)).length * 2 + CFG.fracos.filter(w => has(t, w)).length; };
 const bloqueada = n => CFG.bloqueadas.some(w => has(textoDe(n), w));
-const relevante = n => !bloqueada(n) && pontos(n) >= CFG.pontosMinimos;
+/* a manchete precisa ter pelo menos 1 ponto sozinha; o texto do feed só soma (evita notícia que cita o tema de passagem) */
+const relevante = n => !bloqueada(n) && pontos({ titulo: n.titulo }) >= 1 && pontos(n) >= CFG.pontosMinimos;
 const temaDe = n => { const t = textoDe(n); for (const [tema, ws] of Object.entries(CFG.temas)) if (ws.some(w => has(t, w))) return tema; return CFG.temaPadrao; };
 const chave = s => norm(s).replace(/[^a-z0-9]+/g, ' ').trim();
 
